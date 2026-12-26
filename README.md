@@ -3,6 +3,8 @@ Welcome to the repository investigating the research question: are top-down fall
 
 Before running any code please set up a Python `venv` and install the dependencies in `requirements.txt`.
 
+Our methodology, findings, and discussion can be found in the report in file `Language_Technology_Project.pdf`.
+
 # Prompting
 To collect the prompting results, please `cd prompting` and then run one of the folloiwng files:
 1. hierarchical_new.py (for the Hierarchical prompting setup)
